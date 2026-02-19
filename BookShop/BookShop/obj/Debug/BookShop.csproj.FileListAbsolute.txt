@@ -1,0 +1,11 @@
+C:\Files\C#\BookShop\BookShop\bin\Debug\BookShop.exe.config
+C:\Files\C#\BookShop\BookShop\bin\Debug\BookShop.exe
+C:\Files\C#\BookShop\BookShop\bin\Debug\BookShop.pdb
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.csproj.AssemblyReference.cache
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.BookEditForm.resources
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.Form1.resources
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.Properties.Resources.resources
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.csproj.GenerateResource.cache
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.csproj.CoreCompileInputs.cache
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.exe
+C:\Files\C#\BookShop\BookShop\obj\Debug\BookShop.pdb

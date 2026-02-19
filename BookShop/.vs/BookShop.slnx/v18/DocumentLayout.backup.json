@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Files\\C#\\BookShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|c:\\files\\c#\\bookshop\\bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|c:\\files\\c#\\bookshop\\bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|c:\\files\\c#\\bookshop\\bookshop\\bookeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\bookeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|c:\\files\\c#\\bookshop\\bookshop\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|c:\\files\\c#\\bookshop\\bookshop\\bookeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9BDF602-3249-4E2E-9268-B7F8B8E03DCE}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\bookeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookEditForm.cs",
+              "DocumentMoniker": "C:\\Files\\C#\\BookShop\\BookShop\\BookEditForm.cs",
+              "RelativeDocumentMoniker": "BookShop\\BookEditForm.cs",
+              "ToolTip": "C:\\Files\\C#\\BookShop\\BookShop\\BookEditForm.cs",
+              "RelativeToolTip": "BookShop\\BookEditForm.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAqwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:46:16.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Files\\C#\\BookShop\\BookShop\\Form1.cs",
+              "RelativeDocumentMoniker": "BookShop\\Form1.cs",
+              "ToolTip": "C:\\Files\\C#\\BookShop\\BookShop\\Form1.cs*",
+              "RelativeToolTip": "BookShop\\Form1.cs*",
+              "ViewState": "AgIAAJoBAAAAAAAAAAAqwL4BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:43:56.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Files\\C#\\BookShop\\BookShop\\BookEditForm.cs",
+              "RelativeDocumentMoniker": "BookShop\\BookEditForm.cs",
+              "ToolTip": "C:\\Files\\C#\\BookShop\\BookShop\\BookEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BookShop\\BookEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:19:45.753Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Files\\C#\\BookShop\\BookShop\\Book.cs",
+              "RelativeDocumentMoniker": "BookShop\\Book.cs",
+              "ToolTip": "C:\\Files\\C#\\BookShop\\BookShop\\Book.cs",
+              "RelativeToolTip": "BookShop\\Book.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:18:51.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Files\\C#\\BookShop\\BookShop\\Form1.cs",
+              "RelativeDocumentMoniker": "BookShop\\Form1.cs",
+              "ToolTip": "C:\\Files\\C#\\BookShop\\BookShop\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "BookShop\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:16:39.188Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
